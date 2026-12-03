@@ -43,7 +43,7 @@ Estudiante de segundo curso de Desarrollo de Aplicaciones Web (DAW) en el **IES 
 ## 📂 Repositorios destacados
 
 - [**DAW2**](https://github.com/Pablogg25/DAW2) — Proyectos y ejercicios de segundo curso de DAW.
-- **TASKSTRACKER** — Aplicación de gestión y seguimiento de horas dedicadas a proyectos.
+- [**TASKSTRACKER**](https://github.com/Pablogg25/TaskTraker) — Aplicación de gestión y seguimiento de horas dedicadas a proyectos.
 
 ## ⏰ Disponibilidad
 
